@@ -12,7 +12,7 @@ const App = () => {
       {/* Main Content */}
       <main className="flex-1 p-6">
         <section className="bg-white rounded-2xl shadow-md p-6 mb-6">
-          <h2 className="text-xl font-semibold mb-2">Welcome 👋</h2>
+          <h2 className="text-xl font-semibold mb-2">Welcome 👋 my friend welcom</h2>
           <p className="text-gray-600">
             Ye ek simple React web page hai jo Tailwind CSS se styled hai.
           </p>
